@@ -26,7 +26,7 @@ from telegram.constants import ParseMode
 
 API_KEY = "prince"
 BASE_URL = "https://api.princetechn.com/api"
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8713564669:AAF6bW46uCxgY9O8Dn6hrDJxZtiDhWDteQE")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8806572338:AAF-v_hb1Brsu1KC-SvGkIgp0fEQ__Mp4P8")
 WEBSITE_URL = "https://stream-nine-hazel.vercel.app"
 RESULTS_PER_PAGE = 6
 
